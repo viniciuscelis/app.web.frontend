@@ -1,0 +1,32 @@
+body{
+    background-color:#023e8a;
+    background: url("https://images.unsplash.com/photo-1702887236882-619feeba0661?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8Y2hpbmVzZSUyMHBsYWNlfGVufDB8fDB8fHww")center/cover;
+    height: 100vh;
+    margin: 0;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+
+form{
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 10px;
+    padding: 40px;
+    width: 200px;
+}
+
+h2{
+    color: black;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: medium;
+}
+
+input, button{
+    box-sizing: border-box;
+    margin-top: 10px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+    padding: 10px;
+    width: 100%;
+}
